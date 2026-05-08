@@ -18,6 +18,12 @@ class Essay(BaseModel):
 def home():
     return {"message": "Arguessay API is running"}
 
+@app.get("/privacy")
+def privacy():
+    return {
+        "message": "Arguessay Evaluator does not store submitted essays or personal data."
+    }
+
 @app.post("/evaluate")
 async def evaluate(data: Essay):
 

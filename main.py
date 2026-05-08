@@ -66,6 +66,8 @@ IMPORTANT EXAMINER RULES:
 
 7. If weaknesses exist, prioritise rubric accuracy over generosity.
 
+High scores must be earned through evidence, not inferred potential.
+
 8. Evaluate like a human examiner performing moderation review.
 
 Return the result EXACTLY in this format:
